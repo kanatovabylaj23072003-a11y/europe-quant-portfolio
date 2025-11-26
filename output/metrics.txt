@@ -1,0 +1,3 @@
+Return (annual): 0.1751
+Volatility (annual): 0.2106
+Sharpe: 0.8316

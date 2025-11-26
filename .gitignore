@@ -1,0 +1,13 @@
+# virtual env
+venv/
+
+# compiled python files
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# временные/тяжёлые файлы (по желанию)
+Quant_Report.pdf
+
